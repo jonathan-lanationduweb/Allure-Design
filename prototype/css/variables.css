@@ -1,0 +1,47 @@
+/* Allure Design — jetons de design (maquette v0.3).
+   Palette issue de la planche « Une identité sobre, ancrée dans la matière » (27/11/2026).
+   Le vert est une conversion sRGB du JPEG CMJN : à confirmer avec le fichier de marque. */
+:root {
+  /* Couleurs */
+  --c-vert: #24301A;          /* logo, titres, boutons — 12,4:1 sur ivoire */
+  --c-vert-2: #34432A;        /* survol */
+  --c-ivoire: #F6F2EA;        /* fond principal */
+  --c-pierre: #E5DDCF;        /* fond secondaire */
+  --c-sauge: #A8B09A;         /* accent ponctuel, toujours avec texte vert */
+  --c-taupe: #736B5C;         /* texte secondaire sur ivoire — 4,7:1 */
+  --c-taupe-fonce: #655E50;   /* texte secondaire sur pierre — 4,8:1 */
+  --c-charbon: #272923;       /* texte courant — 13,2:1 */
+  --c-filet: #CFC6B6;
+  --c-erreur: #9B2C20;
+  --c-succes: #24301A;
+
+  /* Typographie : Instrument Sans seule (piste A recommandée) */
+  --f-base: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --t-xs: .8125rem;
+  --t-s: .9375rem;
+  --t-m: 1.0625rem;
+  --t-l: clamp(1.2rem, 1.05rem + .5vw, 1.4rem);
+  --t-xl: clamp(2rem, 1.35rem + 2.1vw, 2.875rem);    /* 46 px à 1440, comme le modèle */
+  --t-xxl: clamp(2.1rem, .9rem + 4.4vw, 4.5rem);     /* 72 px à 1440 */
+
+  /* Espacements */
+  --s-1: .25rem; --s-2: .5rem; --s-3: .75rem; --s-4: 1rem;
+  --s-5: 1.5rem; --s-6: 2rem; --s-7: 3rem; --s-8: 5rem; --s-9: clamp(5rem, 3.5rem + 5vw, 8.75rem);
+  --gouttiere: clamp(1rem, .3rem + 2.6vw, 2.5rem);
+  --largeur: 82rem;
+  --largeur-texte: 42rem;
+
+  /* Formes : coins d’image modérés, boutons presque droits */
+  --rayon-image: 16px;
+  --rayon-bouton: 2px;
+
+  /* Mouvements */
+  --m-devoile: 500ms;
+  --m-menu: 180ms;
+  --m-legende: 260ms;
+  --ease-sortie: cubic-bezier(.22, .61, .36, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --m-devoile: 0ms; --m-menu: 0ms; --m-legende: 0ms; }
+}

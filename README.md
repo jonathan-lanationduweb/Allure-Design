@@ -6,7 +6,7 @@ Site vitrine d’Allure Design, entreprise de rénovation et d’aménagement in
 
 | Version | Contenu | État |
 | --- | --- | --- |
-| v0.1.0 | Maquette cliquable, inventaire, plan du site, recette | **en validation** |
+| v0.1.0 | Maquette cliquable (itération v0.3 en cours), inventaire, plan du site, recette | **en validation** |
 | v0.2.0 | Site statique de préproduction | à venir |
 | v1.0.0 | Thème à blocs et module WordPress, mise en ligne | à venir |
 
@@ -39,7 +39,7 @@ prototype/
   html/                          Pages générées (ne pas modifier à la main)
   css/                           variables · base · layout · components · pages
   js/                            Un module par interaction (etat, voile, menu, devoile, avant-apres, devis, maquette)
-  assets/                        svg/ (branche) · images/ambiance/ (visuels provisoires)
+  assets/                        logo/ (monogramme SVG) · images/photos/ (photos Pexels en WebP)
 tools/
   build-prototype.py             Assemblage de la maquette
   verifier-arborescence.sh       Refuse .claude/, secrets et sauvegardes (local + CI)
@@ -53,7 +53,7 @@ Règles : HTML, CSS, JS et PHP séparés. Aucun style ou script en ligne dans le
 
 - **Textes** : `prototype/src/pages/<page>.html` (l’en-tête de commentaire porte le titre SEO, la description et l’URL cible), puis relancer `build-prototype.py`.
 - **Couleurs, typographie, espacements, durées** : `prototype/css/variables.css`.
-- **Image** : raccourci `{{visuel fichier=salon.svg forme=portrait alt="…" legende="…"}}`, avec les formes `paysage`, `portrait`, `haut`, `carre`, `large` et les drapeaux `principale`, `arche`, `fixe`.
+- **Image** : raccourci `{{photo nom=piece-arches forme=bandeau alt="…" legende="…" tailles="…"}}` (formes `paysage`, `portrait`, `haut`, `carre`, `large`, `bandeau` ; drapeaux `principale`, `fixe`) et `{{pilule nom=…}}` pour la petite photo insérée dans un titre. Les photos sont dans `prototype/assets/images/photos/` (WebP 640/1200/2000, crédits dans `docs/data/credits-photos.csv`).
 
 ## Branches et livrables
 

@@ -1,0 +1,16 @@
+name: Vérifications
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  arborescence:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Aucun dossier .claude, secret ou sauvegarde
+        run: sh tools/verifier-arborescence.sh
+      - name: La maquette se reconstruit sans erreur
+        run: python3 tools/build-prototype.py

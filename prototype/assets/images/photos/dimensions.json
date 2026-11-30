@@ -1,0 +1,242 @@
+{
+ "ombre-vegetale": {
+  "l": 2000,
+  "h": 3000,
+  "tailles": [
+   640,
+   1200,
+   2000
+  ],
+  "pexels": 11518795
+ },
+ "ombre-chaise": {
+  "l": 2000,
+  "h": 2667,
+  "tailles": [
+   640,
+   1200,
+   2000
+  ],
+  "pexels": 11736189
+ },
+ "piece-arches": {
+  "l": 2000,
+  "h": 1333,
+  "tailles": [
+   640,
+   1200,
+   2000
+  ],
+  "pexels": 13702811
+ },
+ "parquet-hongrie": {
+  "l": 2000,
+  "h": 1319,
+  "tailles": [
+   640,
+   1200,
+   2000
+  ],
+  "pexels": 15066939
+ },
+ "vase-ceramique": {
+  "l": 2000,
+  "h": 3000,
+  "tailles": [
+   640,
+   1200,
+   2000
+  ],
+  "pexels": 15277642
+ },
+ "parquet-reflet": {
+  "l": 2000,
+  "h": 2667,
+  "tailles": [
+   640,
+   1200,
+   2000
+  ],
+  "pexels": 16101859
+ },
+ "fleurs-fenetre": {
+  "l": 2000,
+  "h": 3241,
+  "tailles": [
+   640,
+   1200,
+   2000
+  ],
+  "pexels": 18040456
+ },
+ "toits-paris": {
+  "l": 2000,
+  "h": 2667,
+  "tailles": [
+   640,
+   1200,
+   2000
+  ],
+  "pexels": 2499395
+ },
+ "piece-renovee": {
+  "l": 2000,
+  "h": 2666,
+  "tailles": [
+   640,
+   1200,
+   2000
+  ],
+  "pexels": 27084999
+ },
+ "facade-paris": {
+  "l": 2000,
+  "h": 3200,
+  "tailles": [
+   640,
+   1200,
+   2000
+  ],
+  "pexels": 32241064
+ },
+ "salle-a-manger-paris": {
+  "l": 2000,
+  "h": 2667,
+  "tailles": [
+   640,
+   1200,
+   2000
+  ],
+  "pexels": 34574088
+ },
+ "parquet-soleil": {
+  "l": 2000,
+  "h": 3000,
+  "tailles": [
+   640,
+   1200,
+   2000
+  ],
+  "pexels": 36178801
+ },
+ "couloir-bleu": {
+  "l": 2000,
+  "h": 2800,
+  "tailles": [
+   640,
+   1200,
+   2000
+  ],
+  "pexels": 36274891
+ },
+ "electricien": {
+  "l": 2000,
+  "h": 3000,
+  "tailles": [
+   640,
+   1200,
+   2000
+  ],
+  "pexels": 4981802
+ },
+ "chantier-peinture": {
+  "l": 2000,
+  "h": 1333,
+  "tailles": [
+   640,
+   1200,
+   2000
+  ],
+  "pexels": 5317154
+ },
+ "fauteuil-parquet": {
+  "l": 2000,
+  "h": 1502,
+  "tailles": [
+   640,
+   1200,
+   2000
+  ],
+  "pexels": 5644686
+ },
+ "chantier-porte": {
+  "l": 2000,
+  "h": 2995,
+  "tailles": [
+   640,
+   1200,
+   2000
+  ],
+  "pexels": 5691527
+ },
+ "chantier-portes": {
+  "l": 2000,
+  "h": 2996,
+  "tailles": [
+   640,
+   1200,
+   2000
+  ],
+  "pexels": 5691533
+ },
+ "chantier-fenetre": {
+  "l": 2000,
+  "h": 2996,
+  "tailles": [
+   640,
+   1200,
+   2000
+  ],
+  "pexels": 5691681
+ },
+ "artisan-mesure": {
+  "l": 2000,
+  "h": 1333,
+  "tailles": [
+   640,
+   1200,
+   2000
+  ],
+  "pexels": 6473982
+ },
+ "cuisine-ouverte": {
+  "l": 2000,
+  "h": 1335,
+  "tailles": [
+   640,
+   1200,
+   2000
+  ],
+  "pexels": 7587861
+ },
+ "piece-bleue": {
+  "l": 2000,
+  "h": 1335,
+  "tailles": [
+   640,
+   1200,
+   2000
+  ],
+  "pexels": 7587872
+ },
+ "salon-moulures": {
+  "l": 2000,
+  "h": 2000,
+  "tailles": [
+   640,
+   1200,
+   2000
+  ],
+  "pexels": 8837965
+ },
+ "branche-mur": {
+  "l": 2000,
+  "h": 2667,
+  "tailles": [
+   640,
+   1200,
+   2000
+  ],
+  "pexels": 9852650
+ }
+}

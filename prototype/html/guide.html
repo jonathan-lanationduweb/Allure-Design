@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="fr" class="sans-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guide visuel — maquette Allure Design</title>
+<meta name="description" content="Logo, couleurs, typographie, composants, mouvements, plan du site et aperçu du futur WordPress pour la refonte Allure Design.">
+<!-- Maquette : non indexable. La version d'audit SEO retire cette balise. -->
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://www.allure-design.com/guide/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..500&amp;display=swap">
+
+<link rel="stylesheet" href="../css/variables.css?v=1796030988">
+<link rel="stylesheet" href="../css/base.css?v=1796030988">
+<link rel="stylesheet" href="../css/layout.css?v=1796030988">
+<link rel="stylesheet" href="../css/components.css?v=1796030988">
+<link rel="stylesheet" href="../css/pages.css?v=1796030988">
+<link rel="icon" href="../assets/logo/logo-ad-vert.svg" type="image/svg+xml">
+<script src="../js/etat.js?v=1796030988"></script>
+<script src="../js/voile.js?v=1796030988" defer></script>
+<script src="../js/menu.js?v=1796030988" defer></script>
+<script src="../js/devoile.js?v=1796030988" defer></script>
+<script src="../js/maquette.js?v=1796030988" defer></script>
+</head>
+<body class="">
+<a class="lien-evitement" href="#contenu">Aller au contenu</a>
+<div class="voile" aria-hidden="true"><img src="../assets/logo/logo-ad-vert.svg" alt="" width="1415" height="1475"></div>
+<header class="entete">
+  <div class="conteneur conteneur--large entete__barre">
+    <a class="logo" href="index.html" aria-label="Allure Design, accueil">
+      <img src="../assets/logo/logo-ad-vert.svg" alt="" width="1415" height="1475">
+      <span>Allure<br>Design</span>
+    </a>
+    <button class="bouton-menu" type="button" aria-expanded="false" aria-controls="nav-principale">
+      <span class="bouton-menu__texte">Menu</span><span class="bouton-menu__icone" aria-hidden="true"></span>
+    </button>
+    <nav id="nav-principale" class="nav-principale" aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html" data-nav="accueil">Accueil</a></li>
+        <li><a href="services.html" data-nav="services">Nos services</a></li>
+        <li><a href="realisations.html" data-nav="realisations">Réalisations</a></li>
+        <li><a href="conseils.html" data-nav="conseils">Astuces et conseils</a></li>
+        <li class="nav-principale__devis"><a class="bouton" href="devis.html">Demander un devis</a></li>
+      </ul>
+    </nav>
+    <a class="bouton entete__devis" href="devis.html" data-nav="devis">Demander un devis</a>
+  </div>
+</header>
+<main id="contenu" tabindex="-1">
+<section class="ouverture">
+  <div class="conteneur">
+    <p class="surtitre">Allure Design / maquette v0.3</p>
+    <h1>Guide visuel</h1>
+    <p class="chapo">Une identité sobre, ancrée dans la matière. Déroulé et rythme inspirés de la variante d’accueil n° 1 de Floral, recomposés sans reprendre son code ni ses visuels.</p>
+    <ul class="onglets actions--centre suite">
+      <li><a href="#logo">Logo</a></li>
+      <li><a href="#couleurs">Couleurs</a></li>
+      <li><a href="#typo">Typographie</a></li>
+      <li><a href="#composants">Composants</a></li>
+      <li><a href="#mouvements">Mouvements</a></li>
+      <li><a href="#plan">Plan du site</a></li>
+      <li><a href="#wordpress">Futur WordPress</a></li>
+      <li><a href="#a-confirmer">À confirmer</a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section section--sans-haut" id="logo" aria-labelledby="t-logo">
+  <div class="conteneur">
+    <hr class="filet">
+    <h2 id="t-logo" class="suite">Logo</h2>
+    <p>Monogramme AD sous un toit. Version vectorielle tracée à partir du JPEG fourni (2000 px) : à remplacer par le fichier maître dès réception.</p>
+    <div class="logos">
+      <div><img src="../assets/logo/logo-ad-vert.svg" alt="Logo Allure Design en vert sur fond ivoire" width="1415" height="1475"></div>
+      <div class="fond-vert"><img src="../assets/logo/logo-ad-ivoire.svg" alt="Logo Allure Design en ivoire sur fond vert" width="1415" height="1475"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--pierre" id="couleurs" aria-labelledby="t-couleurs">
+  <div class="conteneur">
+    <h2 id="t-couleurs">La palette</h2>
+    <div class="nuancier">
+      <div class="nuance"><div class="nuance__couleur nuance--vert"></div><strong>Vert du logo</strong><span>#24301A · titres, boutons · 12,4:1</span></div>
+      <div class="nuance"><div class="nuance__couleur nuance--ivoire"></div><strong>Ivoire</strong><span>#F6F2EA · fond principal</span></div>
+      <div class="nuance"><div class="nuance__couleur nuance--pierre"></div><strong>Pierre</strong><span>#E5DDCF · fond secondaire</span></div>
+      <div class="nuance"><div class="nuance__couleur nuance--sauge"></div><strong>Sauge</strong><span>#A8B09A · accent, texte vert</span></div>
+      <div class="nuance"><div class="nuance__couleur nuance--taupe"></div><strong>Taupe</strong><span>#736B5C · texte secondaire · 4,7:1</span></div>
+      <div class="nuance"><div class="nuance__couleur nuance--charbon"></div><strong>Charbon</strong><span>#272923 · texte courant · 13,2:1</span></div>
+    </div>
+    <p class="suite">Ajustement : le taupe tombe à 3,9:1 sur le fond pierre. Sur ce fond, le texte secondaire passe en #655E50 (4,8:1).</p>
+  </div>
+</section>
+
+<section class="section" id="typo" aria-labelledby="t-typo">
+  <div class="conteneur">
+    <h2 id="t-typo">Typographie</h2>
+    <p>Instrument Sans (piste A de la planche, licence SIL OFL). Mélange demandé : grands titres d’ouverture en capitales, comme le modèle, et titres de section en phrase, comme la planche. Repères, menu et boutons en petites capitales espacées.</p>
+    <div class="echelle-type">
+      <p><span class="demo-h1">Rénovation intérieure</span><code>H1 · capitales · 72 px à 1440 · interlignage 1,12</code></p>
+      <p><span class="demo-h2">Des intérieurs pensés pour votre quotidien.</span><code>H2 · phrase · 46 px · approche −0,025 em</code></p>
+      <p><span class="h3">Modernisation d’intérieur</span><code>H3 · 22 px</code></p>
+      <p><span class="surtitre">Repère de rubrique</span><code>13 px · capitales · espacement 0,12 em · taupe</code></p>
+      <p><span>Rénovation complète, parquet et finitions : Allure Design accompagne vos projets à Paris et en Île-de-France.</span><code>Texte · 17 px · interlignage 1,6</code></p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--pierre" id="composants" aria-labelledby="t-composants">
+  <div class="conteneur">
+    <h2 id="t-composants">Composants</h2>
+    <div class="actions">
+      <a class="bouton" href="devis.html">Parlons de votre projet</a>
+      <a class="bouton bouton--ligne" href="services.html">Découvrir nos services</a>
+      <a class="lien-fleche" href="realisations.html">Voir nos réalisations</a>
+    </div>
+    <p class="suite">Photos : coins arrondis à 16 px, recadrages bandeau 2,2:1 (4:5 sur mobile), 16:9, 3:2, 4:5 et carré. Mention discrète « Illustration » sur chaque visuel provisoire. Toutes les photos sont de vraies prises de vue Pexels (licence Pexels), aucune image générée.</p>
+  </div>
+</section>
+
+<section class="section" id="mouvements" aria-labelledby="t-mouvements">
+  <div class="conteneur">
+    <h2 id="t-mouvements">Mouvements</h2>
+    <div class="demo-mouvement">
+      <div>
+        <h3>Dévoilement · 500 ms</h3>
+        <figure class="photo photo--paysage">
+          <div class="photo__cadre" id="demo-devoile" data-devoile>
+            <img src="../assets/images/photos/salon-moulures-640.webp" alt="Salon aux moulures" width="640" height="640" loading="lazy">
+          </div>
+          <figcaption class="legende">La légende suit le cadre.</figcaption>
+        </figure>
+        <button class="bouton bouton--ligne" type="button" data-rejouer="demo-devoile">Rejouer</button>
+      </div>
+      <div>
+        <h3>Menu · 180 ms</h3>
+        <p>Sous 1024 px, le bouton « Menu » ouvre un panneau ; Échap le referme et rend le focus. Les liens se soulignent au survol en 180 ms.</p>
+      </div>
+      <div>
+        <h3>Voile de chargement</h3>
+        <p>Monogramme sur fond ivoire, première visite seulement. Il part dès que l’image principale est prête, 450 ms au plus. Absent sans JavaScript et en mouvement réduit.</p>
+        <a class="lien-fleche" href="index.html?voile=1">Revoir le voile</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--pierre" id="plan" aria-labelledby="t-plan">
+  <div class="conteneur">
+    <h2 id="t-plan">Plan du site</h2>
+    <div class="defilement-x">
+      <table class="tableau">
+        <caption>Pages et gabarits (les URL actuelles sont conservées)</caption>
+        <thead><tr><th scope="col">Page</th><th scope="col">URL</th><th scope="col">Gabarit WordPress</th><th scope="col">Maquette</th></tr></thead>
+        <tbody>
+          <tr><td>Accueil</td><td>/</td><td>front-page</td><td><a href="index.html">Ouvrir</a></td></tr>
+          <tr><td>Nos services</td><td>/renovation-amenagement-interieur/</td><td>page-services</td><td><a href="services.html">Ouvrir</a></td></tr>
+          <tr><td>Réalisations</td><td>/realisation-projet/</td><td>archive-realisation</td><td><a href="realisations.html">Ouvrir</a></td></tr>
+          <tr><td>Fiche réalisation</td><td>/realisation-projet/{projet}/</td><td>single-realisation</td><td><a href="projet-avant-apres.html">Avec avant/après</a> · <a href="projet-sans-photos.html">sans photos</a></td></tr>
+          <tr><td>Astuces et conseils</td><td>/blog/</td><td>home</td><td><a href="conseils.html">Ouvrir</a></td></tr>
+          <tr><td>Article (71)</td><td>/savoir-faire-dallure-design/{article}/</td><td>single</td><td><a href="article.html">Ouvrir</a></td></tr>
+          <tr><td>Demander un devis</td><td>/demander-un-devis/</td><td>page-devis</td><td><a href="devis.html">Ouvrir</a></td></tr>
+          <tr><td>Pages légales (4)</td><td>/mentions-legales/ (à créer), confidentialité, CGU, CGV</td><td>page</td><td><a href="page-legale.html">Ouvrir</a></td></tr>
+          <tr><td>Page introuvable</td><td>—</td><td>404</td><td><a href="404.html">Ouvrir</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="wordpress" aria-labelledby="t-wp">
+  <div class="conteneur">
+    <h2 id="t-wp">Aperçu du futur WordPress</h2>
+    <p>Blocs en pointillés bleus : modifiables par le gestionnaire. Blocs gris : verrouillés pour préserver la mise en page.</p>
+    <div class="defilement-x">
+      <div class="apercu-wp" role="img" aria-label="Schéma de l’éditeur WordPress : liste des blocs de l’accueil à gauche, blocs de la page à droite">
+        <div class="apercu-wp__liste">
+          <strong>Accueil · blocs</strong>
+          <span>En-tête (partie de modèle)</span>
+          <span class="actif">Premier écran</span>
+          <span>Prestations</span>
+          <span>Réalisations sélectionnées</span>
+          <span>Équipe</span>
+          <span>Questions fréquentes</span>
+          <span>Conseils (derniers articles)</span>
+          <span>Bandeau devis</span>
+          <span>Pied de page (partie de modèle)</span>
+        </div>
+        <div class="apercu-wp__canevas">
+          <div class="bloc-wp bloc-wp--verrou" data-bloc="En-tête · menu modifiable">Monogramme · menu · bouton devis</div>
+          <div class="bloc-wp" data-bloc="Titre + image en ligne">Rénovation intérieure [gros plan matière] à Paris et en Île-de-France</div>
+          <div class="bloc-wp" data-bloc="Paragraphe">Repenser une pièce, transformer un appartement…</div>
+          <div class="bloc-wp" data-bloc="Boutons">Demander un devis · Voir nos réalisations</div>
+          <div class="bloc-wp" data-bloc="Image bandeau">Remplacer, recadrer, texte alternatif</div>
+          <div class="bloc-wp bloc-wp--verrou" data-bloc="Requête · Réalisations">4 réalisations mises en avant (case à cocher dans la fiche)</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--pierre" id="a-confirmer" aria-labelledby="t-confirmer">
+  <div class="conteneur">
+    <h2 id="t-confirmer">À confirmer avant validation</h2>
+    <ul class="liste-a-confirmer">
+      <li>Fichier maître du logo (SVG ou AI) et vert exact</li>
+      <li>Adresse, téléphone et e-mail officiels</li>
+      <li>Photos de chantiers autorisées et une paire avant/après du même angle</li>
+      <li>Informations des réalisations (lieu, surface, durée)</li>
+      <li>Paragraphe Plomberie</li>
+      <li>Auteur affiché sur les articles</li>
+      <li>Texte des mentions légales</li>
+      <li>Étapes après la demande de devis</li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pied">
+  <div class="conteneur conteneur--large">
+    <div class="pied__grille">
+      <div class="pied__appel">
+        <a class="logo" href="index.html" aria-label="Allure Design, accueil">
+          <img src="../assets/logo/logo-ad-vert.svg" alt="" width="1415" height="1475">
+          <span>Allure<br>Design</span>
+        </a>
+        <h2>Un projet de rénovation ? Parlons-en.</h2>
+        <p>Allure Design accompagne vos projets de rénovation et d’aménagement intérieur à Paris et en Île-de-France.</p>
+        <a class="bouton" href="devis.html">Demander un devis</a>
+      </div>
+      <nav aria-label="Liens utiles">
+        <h3>Le site</h3>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="services.html">Nos services</a></li>
+          <li><a href="realisations.html">Réalisations</a></li>
+          <li><a href="conseils.html">Astuces et conseils</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Prestations">
+        <h3>Prestations</h3>
+        <ul>
+          <li><a href="services.html#renovation-complete">Rénovation complète</a></li>
+          <li><a href="services.html#modernisation">Modernisation</a></li>
+          <li><a href="services.html#bureaux-commerces">Bureaux et commerces</a></li>
+          <li><a href="services.html#sols">Parquet et sols</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h3>Contact</h3>
+        <address>
+          <span>45 rue des Boulets<br>75011 Paris</span>
+          <a href="tel:+33661486267">+33 6 61 48 62 67</a>
+          <a href="mailto:contact@allure-design.com">contact@allure-design.com</a>
+        </address>
+      </div>
+    </div>
+    <div class="pied__bas">
+      <p>© 2026 Allure Design · Paris et Île-de-France</p>
+      <ul>
+        <li><a href="page-legale.html">Mentions légales</a></li>
+        <li><a href="page-legale.html">Politique de confidentialité</a></li>
+        <li><a href="page-legale.html">CGU</a></li>
+        <li><a href="page-legale.html">CGV</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<div class="barre-maquette">
+  <button type="button" aria-expanded="false" aria-controls="panneau-maquette">Maquette v0.3 · Écrans</button>
+  <div class="barre-maquette__panneau" id="panneau-maquette" hidden>
+    <h2>Parcours</h2>
+    <ul>
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="services.html">Nos services</a></li>
+      <li><a href="realisations.html">Réalisations</a></li>
+      <li><a href="projet-avant-apres.html">Fiche projet · avec avant/après</a></li>
+      <li><a href="projet-sans-photos.html">Fiche projet · sans photos autorisées</a></li>
+      <li><a href="conseils.html">Astuces et conseils</a></li>
+      <li><a href="article.html">Article</a></li>
+      <li><a href="devis.html">Demander un devis</a></li>
+      <li><a href="page-legale.html">Page légale</a></li>
+      <li><a href="404.html">Page 404</a></li>
+    </ul>
+    <h2>Pour la validation</h2>
+    <ul>
+      <li><a href="guide.html">Guide visuel, mouvements et WordPress</a></li>
+      <li><a href="index.html?voile=1">Revoir le voile de chargement</a></li>
+    </ul>
+  </div>
+</div>
+</body>
+</html>

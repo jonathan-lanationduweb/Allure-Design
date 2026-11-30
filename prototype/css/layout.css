@@ -1,0 +1,42 @@
+/* Mise en page : conteneurs, sections, en-têtes de section */
+.conteneur { width: 100%; max-width: var(--largeur); margin-inline: auto; padding-inline: var(--gouttiere); }
+.conteneur--large { max-width: 92rem; }
+.conteneur--texte { max-width: calc(var(--largeur-texte) + 2 * var(--gouttiere)); }
+
+.section { padding-block: var(--s-9); }
+.section--serree { padding-block: var(--s-8); }
+.section--sans-haut { padding-top: 0; }
+.section--pierre { background: var(--c-pierre); }
+.section--pierre .surtitre, .section--pierre p { color: var(--c-taupe-fonce); }
+.filet { border: 0; border-top: 1px solid var(--c-filet); margin: 0; }
+
+/* Repère de rubrique : petites capitales espacées, comme la planche */
+.surtitre {
+  display: block; margin: 0 0 var(--s-4);
+  font-size: var(--t-xs); font-weight: 500; letter-spacing: .12em; text-transform: uppercase; color: var(--c-taupe);
+}
+
+.chapo { font-size: var(--t-l); line-height: 1.5; color: var(--c-charbon); max-width: 36rem; }
+
+.entete-section { display: grid; gap: var(--s-4); margin-bottom: var(--s-7); }
+.entete-section p { color: var(--c-taupe); margin: 0; max-width: 34rem; }
+.entete-section--centre { text-align: center; justify-items: center; }
+@media (min-width: 64rem) {
+  .entete-section--ligne { grid-template-columns: 1fr auto; align-items: end; column-gap: var(--s-7); }
+}
+
+.actions { display: flex; flex-wrap: wrap; gap: var(--s-4) var(--s-5); align-items: center; }
+.actions--centre { justify-content: center; }
+.suite { margin-top: var(--s-7); }
+
+.fil-ariane { font-size: var(--t-xs); letter-spacing: .08em; text-transform: uppercase; color: var(--c-taupe); margin-bottom: var(--s-5); }
+.fil-ariane ol { list-style: none; display: flex; flex-wrap: wrap; gap: var(--s-2); padding: 0; margin: 0; }
+.fil-ariane li + li::before { content: "/"; margin-right: var(--s-2); }
+.fil-ariane a { color: inherit; text-decoration: none; }
+.fil-ariane a:hover { text-decoration: underline; }
+
+/* Ouverture des pages intérieures, centrée comme l’accueil du modèle */
+.ouverture { padding-block: var(--s-8) var(--s-8); text-align: center; }
+.ouverture .fil-ariane ol { justify-content: center; }
+.ouverture h1 { max-width: 20ch; margin-inline: auto; }
+.ouverture .chapo { margin: 0 auto; color: var(--c-taupe); }

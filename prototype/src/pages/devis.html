@@ -1,0 +1,128 @@
+<!--
+titre: Demander un devis de rénovation | Allure Design
+description: Décrivez votre projet de rénovation ou d’aménagement à Paris et en Île-de-France. Allure Design vous recontacte pour préciser les travaux à chiffrer.
+url: /demander-un-devis/
+nav: devis
+scripts: devis
+-->
+<p class="bandeau-demo" role="note">Maquette : ce formulaire n’envoie aucune donnée.</p>
+<section class="ouverture">
+  <div class="conteneur">
+    <nav class="fil-ariane" aria-label="Fil d’Ariane"><ol><li><a href="index.html">Accueil</a></li><li aria-current="page">Demander un devis</li></ol></nav>
+    <h1>Parlez-nous de votre projet</h1>
+    <p class="chapo">Indiquez le lieu du chantier, les pièces concernées et les travaux envisagés. Nous vous recontacterons pour faire le point.</p>
+  </div>
+</section>
+
+<section class="section section--sans-haut" aria-label="Formulaire de demande de devis">
+  <div class="conteneur devis">
+    <div>
+      <div class="etats-devis" role="group" aria-label="États à présenter (maquette)">
+        <span>États de la maquette :</span>
+        <button type="button" data-etat-devis="formulaire" aria-pressed="true">Formulaire</button>
+        <button type="button" data-etat-devis="validation" aria-pressed="false">Erreurs</button>
+        <button type="button" data-etat-devis="succes" aria-pressed="false">Succès</button>
+        <button type="button" data-etat-devis="erreur" aria-pressed="false">Échec d’envoi</button>
+        <button type="button" data-etat-devis="indispo" aria-pressed="false">Indisponible</button>
+      </div>
+
+      <div id="devis-retour" aria-live="polite"></div>
+
+      <div id="resume-erreurs" class="message message--erreur" tabindex="-1" hidden>
+        <h2>Certains champs sont à compléter</h2>
+        <p>Les champs concernés sont signalés ci-dessous.</p>
+      </div>
+
+      <form id="form-devis" class="formulaire" action="#" method="post" novalidate>
+        <p class="aide">Les champs marqués d’un astérisque (*) sont obligatoires.</p>
+        <div class="formulaire__ligne">
+          <div class="champ">
+            <label for="nom">Nom et prénom *</label>
+            <input id="nom" name="nom" type="text" autocomplete="name" required aria-describedby="nom-erreur">
+            <p class="erreur" id="nom-erreur"></p>
+          </div>
+          <div class="champ">
+            <label for="email">E-mail *</label>
+            <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-erreur">
+            <p class="erreur" id="email-erreur"></p>
+          </div>
+        </div>
+        <div class="formulaire__ligne">
+          <div class="champ">
+            <label for="telephone">Téléphone</label>
+            <input id="telephone" name="telephone" type="tel" autocomplete="tel" inputmode="tel" aria-describedby="telephone-aide telephone-erreur">
+            <p class="aide" id="telephone-aide">Facultatif, pour vous rappeler plus vite.</p>
+            <p class="erreur" id="telephone-erreur"></p>
+          </div>
+          <div class="champ">
+            <label for="commune">Commune du chantier *</label>
+            <input id="commune" name="commune" type="text" autocomplete="address-level2" required aria-describedby="commune-erreur">
+            <p class="erreur" id="commune-erreur"></p>
+          </div>
+        </div>
+        <fieldset class="champ">
+          <legend>Type de travaux</legend>
+          <div class="choix">
+            <label><input type="checkbox" name="travaux" value="renovation"> Rénovation complète</label>
+            <label><input type="checkbox" name="travaux" value="modernisation"> Modernisation</label>
+            <label><input type="checkbox" name="travaux" value="pro"> Bureaux ou commerce</label>
+            <label><input type="checkbox" name="travaux" value="sols"> Parquet et sols</label>
+            <label><input type="checkbox" name="travaux" value="peinture"> Peinture</label>
+            <label><input type="checkbox" name="travaux" value="electricite"> Électricité</label>
+          </div>
+        </fieldset>
+        <div class="champ">
+          <label for="projet">Votre projet *</label>
+          <textarea id="projet" name="projet" required aria-describedby="projet-aide projet-erreur"></textarea>
+          <p class="aide" id="projet-aide">Pièces concernées, surface approximative, état actuel, délai souhaité.</p>
+          <p class="erreur" id="projet-erreur"></p>
+        </div>
+        <div class="champ">
+          <label class="case" for="consentement"><input id="consentement" name="consentement" type="checkbox" required aria-describedby="consentement-erreur"> <span>J’accepte qu’Allure Design utilise ces informations pour me recontacter au sujet de ma demande. <a href="page-legale.html">Politique de confidentialité</a></span></label>
+          <p class="erreur" id="consentement-erreur"></p>
+        </div>
+        <div><button class="bouton" type="submit">Envoyer ma demande</button></div>
+      </form>
+
+      <template id="modele-succes">
+        <div class="message message--succes">
+          <h2>Merci, votre demande est bien envoyée</h2>
+          <p>Nous vous recontactons pour faire le point sur votre projet. Un récapitulatif vous a été envoyé par e-mail.</p>
+          <p class="actions"><a class="lien-fleche" href="realisations.html">Voir nos réalisations</a> <button class="lien-fleche" type="button" data-recommencer>Faire une autre demande</button></p>
+        </div>
+      </template>
+      <template id="modele-erreur">
+        <div class="message message--erreur">
+          <h2>Votre demande n’a pas pu être envoyée</h2>
+          <p>Vos informations sont conservées dans le formulaire. Réessayez dans un instant ou écrivez-nous à <a href="mailto:contact@allure-design.com">contact@allure-design.com</a>.</p>
+        </div>
+      </template>
+      <template id="modele-indispo">
+        <div class="message message--indispo">
+          <h2>Le formulaire est momentanément indisponible</h2>
+          <p>Contactez-nous directement au <a href="tel:+33661486267">+33 6 61 48 62 67</a> ou à <a href="mailto:contact@allure-design.com">contact@allure-design.com</a>.</p>
+        </div>
+      </template>
+    </div>
+
+    <aside aria-label="Coordonnées et étapes">
+      <div class="devis__bloc">
+        <h2>Nous joindre</h2>
+        <address class="coordonnees">
+          <a href="tel:+33661486267">+33 6 61 48 62 67</a>
+          <a href="mailto:contact@allure-design.com">contact@allure-design.com</a>
+          <span>45 rue des Boulets, 75011 Paris</span>
+        </address>
+      </div>
+      <div class="devis__bloc">
+        <h2>Ensuite</h2>
+        <ol>
+          <li>Nous lisons votre demande.</li>
+          <li>Nous vous appelons pour préciser les travaux.</li>
+          <li>Visite si nécessaire, puis chiffrage.</li>
+        </ol>
+      </div>
+      {{photo nom=vase-ceramique forme=portrait tailles="(min-width: 64rem) 28vw, 92vw" alt="Vase en céramique blanche et fleurs des champs séchées"}}
+    </aside>
+  </div>
+</section>
