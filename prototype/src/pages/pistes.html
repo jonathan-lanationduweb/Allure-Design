@@ -1,0 +1,110 @@
+<!--
+titre: Trois directions d’accueil — Allure Design
+description: Comparaison de trois directions artistiques pour la page d’accueil Allure Design.
+url: /pistes/
+gabarit: nu
+css: pistes
+-->
+<header class="pistes-entete">
+  <div class="conteneur conteneur--large">
+    <p class="surtitre">Allure Design · choisir une direction</p>
+    <h1 class="pistes-titre">Trois directions pour l’accueil</h1>
+    <p>Même identité (logo, palette et Instrument Sans de la planche), mêmes textes, trois partis pris. Les photos sont de vraies prises de vue en attendant les chantiers Allure Design.</p>
+    <ul class="onglets">
+      <li><a href="#piste-a">A · Plein cadre</a></li>
+      <li><a href="#piste-b">B · Cahier d’architecture</a></li>
+      <li><a href="#piste-c">C · Galerie éditoriale</a></li>
+    </ul>
+  </div>
+</header>
+
+<!-- ===================== PISTE A ===================== -->
+<section class="piste" id="piste-a" aria-labelledby="titre-a">
+  <p class="piste__etiquette">Piste A · Plein cadre <span>La pièce occupe tout l’écran, le texte se pose dessus, comme la variante 2 de Floral.</span></p>
+  <div class="a-hero">
+    <img class="a-hero__fond" src="../assets/images/photos/miroir-arche-1200.webp" srcset="../assets/images/photos/miroir-arche-640.webp 640w, ../assets/images/photos/miroir-arche-1200.webp 1200w, ../assets/images/photos/miroir-arche-2000.webp 2000w" sizes="100vw" alt="Salon parisien : miroir en arche doré, console ancienne et parquet en point de Hongrie" width="2000" height="1502" fetchpriority="high">
+    <div class="a-barre">
+      <a class="a-logo" href="#piste-a"><img src="../assets/logo/logo-ad-ivoire.svg" alt="" width="1415" height="1475"><span>Allure<br>Design</span></a>
+      <nav aria-label="Navigation (piste A)"><ul><li><a href="services.html">Nos services</a></li><li><a href="realisations.html">Réalisations</a></li><li><a href="conseils.html">Conseils</a></li></ul></nav>
+      <a class="a-devis" href="devis.html">Demander un devis ↗</a>
+    </div>
+    <div class="a-hero__texte">
+      <p class="surtitre">Paris · Île-de-France</p>
+      <h2 id="titre-a" class="a-titre">Rénovation intérieure à Paris et en Île‑de‑France</h2>
+      <p>Repenser une pièce, transformer un appartement ou aménager un local professionnel. Allure Design coordonne vos travaux et soigne les finitions.</p>
+      <div class="actions"><a class="bouton bouton--clair" href="devis.html">Demander un devis</a><a class="a-lien" href="realisations.html">Voir nos réalisations ↗</a></div>
+    </div>
+    <figure class="a-vignette">
+      <img src="../assets/images/photos/fleurs-fenetre-640.webp" alt="Bouquet de fleurs séchées dans un vase, devant une fenêtre ancienne" width="640" height="1037" loading="lazy">
+      <figcaption><span>Réalisation</span>Salon, Paris 8ᵉ<br>moulures restaurées</figcaption>
+    </figure>
+  </div>
+  <div class="conteneur conteneur--large a-metiers">
+    <div><span>01</span><h3>Rénovation complète</h3><p>Dépose, réagencement et finitions coordonnés autour d’un même planning.</p></div>
+    <div><span>02</span><h3>Modernisation d’intérieur</h3><p>Revêtements, couleurs et éclairage repensés selon les usages de chaque pièce.</p></div>
+    <div><span>03</span><h3>Bureaux et commerces</h3><p>Des espaces adaptés à votre activité, à la circulation et à l’accueil.</p></div>
+  </div>
+</section>
+
+<!-- ===================== PISTE B ===================== -->
+<section class="piste piste--b" id="piste-b" aria-labelledby="titre-b">
+  <p class="piste__etiquette">Piste B · Cahier d’architecture <span>Une grille de calque, des figures numérotées et un sommaire des métiers : le site se lit comme un carnet de projet.</span></p>
+  <div class="b-page">
+    <div class="b-barre conteneur conteneur--large">
+      <a class="b-logo" href="#piste-b"><img src="../assets/logo/logo-ad-vert.svg" alt="" width="1415" height="1475"><span>Allure Design</span></a>
+      <nav aria-label="Navigation (piste B)"><ul><li><a href="services.html">Services</a></li><li><a href="realisations.html">Réalisations</a></li><li><a href="conseils.html">Conseils</a></li><li><a class="b-devis" href="devis.html">Devis ↗</a></li></ul></nav>
+    </div>
+    <div class="conteneur conteneur--large b-grille">
+      <div class="b-texte">
+        <p class="b-folio">Cahier n° 01 — Paris, Île-de-France</p>
+        <h2 id="titre-b" class="b-titre">Rénovation intérieure à Paris et<br>en Île‑de‑France</h2>
+        <p class="b-chapo">Repenser une pièce, transformer un appartement ou aménager un local professionnel. Nous coordonnons vos travaux et soignons les finitions, du réagencement aux derniers détails.</p>
+        <div class="actions"><a class="bouton" href="devis.html">Demander un devis</a><a class="lien-fleche" href="realisations.html">Voir nos réalisations</a></div>
+        <ol class="b-sommaire" aria-label="Sommaire des métiers">
+          <li><a href="services.html#renovation-complete"><span>01</span>Rénovation complète<i></i><em>p. 04</em></a></li>
+          <li><a href="services.html#modernisation"><span>02</span>Modernisation d’intérieur<i></i><em>p. 08</em></a></li>
+          <li><a href="services.html#bureaux-commerces"><span>03</span>Bureaux et commerces<i></i><em>p. 12</em></a></li>
+          <li><a href="services.html#sols"><span>04</span>Sols, peinture et électricité<i></i><em>p. 16</em></a></li>
+        </ol>
+      </div>
+      <div class="b-figures">
+        <figure class="b-fig b-fig--1">
+          <div class="b-cadre" data-devoile><img src="../assets/images/photos/sejour-paris-1200.webp" srcset="../assets/images/photos/sejour-paris-640.webp 640w, ../assets/images/photos/sejour-paris-1200.webp 1200w, ../assets/images/photos/sejour-paris-2000.webp 2000w" sizes="(min-width: 64rem) 40vw, 90vw" alt="Séjour parisien lumineux, canapé courbe blanc, plantes et hautes fenêtres" width="2000" height="3556" loading="lazy"></div>
+          <figcaption><b>Fig. 1</b> Séjour, Paris 16ᵉ — rénovation complète</figcaption>
+        </figure>
+        <figure class="b-fig b-fig--2">
+          <div class="b-cadre" data-devoile><img src="../assets/images/photos/sdb-travertin-640.webp" srcset="../assets/images/photos/sdb-travertin-640.webp 640w, ../assets/images/photos/sdb-travertin-1200.webp 1200w" sizes="(min-width: 64rem) 22vw, 60vw" alt="Détail de salle de bains : travertin, robinetterie noire et branches rouges" width="1200" height="800" loading="lazy"></div>
+          <figcaption><b>Fig. 2</b> Détail — travertin et robinetterie murale</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PISTE C ===================== -->
+<section class="piste piste--c" id="piste-c" aria-labelledby="titre-c">
+  <p class="piste__etiquette">Piste C · Galerie éditoriale <span>Une phrase en très grand, puis une suite de pièces à hauteurs variables, comme les pages d’un magazine de décoration.</span></p>
+  <div class="c-page">
+    <div class="c-barre conteneur conteneur--large">
+      <a class="b-logo" href="#piste-c"><img src="../assets/logo/logo-ad-vert.svg" alt="" width="1415" height="1475"><span>Allure Design</span></a>
+      <a class="bouton" href="devis.html">Demander un devis</a>
+    </div>
+    <div class="conteneur conteneur--large">
+      <p class="surtitre">Rénovation et aménagement intérieur · Paris, Île-de-France</p>
+      <h2 id="titre-c" class="c-titre">Des intérieurs pensés pour votre quotidien.</h2>
+      <div class="c-intro">
+        <p>Repenser une pièce, transformer un appartement ou aménager un local professionnel. Allure Design coordonne vos travaux et soigne les finitions, du réagencement aux derniers détails.</p>
+        <a class="lien-fleche" href="realisations.html">Voir nos réalisations</a>
+      </div>
+      <div class="c-galerie">
+        <figure class="c-fig c-fig--1"><div class="b-cadre" data-devoile><img src="../assets/images/photos/chambre-vintage-1200.webp" srcset="../assets/images/photos/chambre-vintage-640.webp 640w, ../assets/images/photos/chambre-vintage-1200.webp 1200w" sizes="(min-width: 64rem) 38vw, 90vw" alt="Chambre parisienne : commode ancienne, fauteuil et rideaux en lin" width="1200" height="901" loading="lazy"></div><figcaption>Chambre · Paris 7ᵉ</figcaption></figure>
+        <figure class="c-fig c-fig--2"><div class="b-cadre" data-devoile><img src="../assets/images/photos/vasque-marbre-640.webp" srcset="../assets/images/photos/vasque-marbre-640.webp 640w, ../assets/images/photos/vasque-marbre-1200.webp 1200w" sizes="(min-width: 64rem) 22vw, 60vw" alt="Vasque en marbre noir posée sur un meuble en chêne" width="640" height="959" loading="lazy"></div><figcaption>Salle d’eau · détail</figcaption></figure>
+        <figure class="c-fig c-fig--3"><div class="b-cadre" data-devoile><img src="../assets/images/photos/fauteuil-vert-640.webp" srcset="../assets/images/photos/fauteuil-vert-640.webp 640w, ../assets/images/photos/fauteuil-vert-1200.webp 1200w" sizes="(min-width: 64rem) 28vw, 70vw" alt="Fauteuil en velours vert près d’une fenêtre" width="640" height="856" loading="lazy"></div><figcaption>Salon · Paris 11ᵉ</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="pistes-pied conteneur conteneur--large">
+  <p>Dis-moi simplement « A », « B » ou « C » (ou un mélange : « l’en-tête de A avec le sommaire de B »). Je décline ensuite la direction choisie sur les 11 écrans.</p>
+</footer>

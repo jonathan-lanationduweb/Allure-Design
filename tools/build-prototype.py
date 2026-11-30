@@ -43,7 +43,7 @@ GABARIT = """<!doctype html>
 <link rel="stylesheet" href="../css/base.css?v={v}">
 <link rel="stylesheet" href="../css/layout.css?v={v}">
 <link rel="stylesheet" href="../css/components.css?v={v}">
-<link rel="stylesheet" href="../css/pages.css?v={v}">
+<link rel="stylesheet" href="../css/pages.css?v={v}">{css_page}
 <link rel="icon" href="../assets/logo/logo-ad-vert.svg" type="image/svg+xml">
 <script src="../js/etat.js?v={v}"></script>
 {scripts}
@@ -140,9 +140,10 @@ def main():
             precharge="\n".join(precharges[:1]),
             scripts="\n".join(f'<script src="../js/{s}.js?v={VERSION}" defer></script>' for s in scripts),
             classe=meta.get("classe", ""),
-            entete=entete.strip(),
+            entete='' if meta.get('gabarit') == 'nu' else entete.strip(),
             corps=corps.strip(),
-            pied=parts["pied"].strip(),
+            pied='' if meta.get('gabarit') == 'nu' else parts["pied"].strip(),
+            css_page=''.join(f'\n<link rel="stylesheet" href="../css/{c.strip()}.css?v={VERSION}">' for c in meta.get('css', '').split(',') if c.strip()),
             maquette=parts["maquette"].strip(),
         )
         (SORTIE / page.name).write_text(html, encoding="utf-8")
