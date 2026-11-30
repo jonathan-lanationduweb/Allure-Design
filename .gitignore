@@ -1,0 +1,35 @@
+# Configuration Claude Code : jamais dans le projet (voir tools/verifier-arborescence.sh)
+.claude/
+**/.claude/
+
+# Secrets et environnement
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+wp-config.php
+auth.json
+
+# Sauvegardes, exports et données clients
+*.sql
+*.sql.gz
+*.wpress
+*.zip
+*.tar.gz
+backups/
+exports/
+donnees-clients/
+docs/rapports/brut/
+
+# Sources de templates à redistribution restreinte (Floral, Kubio…)
+vendor-templates/
+floral/
+
+# Caches et dépendances
+node_modules/
+.cache/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
